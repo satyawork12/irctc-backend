@@ -8,9 +8,9 @@ const app = express();
 
 app.use(express.json());
 
-app.use("/health", healthRoutes);
-app.use("/users", userRoutes);
-app.use("/auth", authRoutes);
+app.use("/api/v1/health", healthRoutes);
+app.use("/api/v1/users", userRoutes);
+app.use("/api/v1/auth", authRoutes);
 
 // Error handling middleware
 app.use(errorHandler)
