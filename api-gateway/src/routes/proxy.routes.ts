@@ -1,6 +1,6 @@
 import { Router } from "express";
 import { createProxyMiddleware } from "http-proxy-middleware";
-import { env } from "../config/env";
+import { env } from "../config/env.js";
 
 const router = Router();
 
